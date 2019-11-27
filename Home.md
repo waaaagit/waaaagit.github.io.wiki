@@ -1,1 +1,1 @@
-Welcome to the waaaagit.github.io wiki!
+Awesome Onmyoji!
