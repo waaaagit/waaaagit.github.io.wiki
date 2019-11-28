@@ -1,1 +1,1 @@
-Awesome Onmyoji!
+Awesome!
